@@ -178,6 +178,24 @@ will not remember why she skipped something, and she will re-research it.
    obligation; missed targets end future funding and can trigger repayment. Promise what she can
    deliver on a bad month.
 
+## The check that runs (built 2026-11-21)
+
+`grant_check.py` in this skill folder turns the laws above into a pass/fail check.
+Run it on every draft before she sees it, and on the tracker before the session ends:
+
+```
+python grant_check.py DRAFT.md --word-limit 500 --prev-funder "Last Funder Name" --request 40000
+python grant_check.py --tracker TRACKER.md
+python grant_check.py --selftest
+```
+
+It fails a draft for: a placeholder figure ("verify later", "TBD", "XX%"), a percentage or count with no
+"(Source, YEAR)" in the same sentence, an earlier funder's name left in the text, going over the word limit,
+and budget line items that do not add up to the request. It fails a tracker for: a status outside the six
+allowed values, a deadline that is not YYYY-MM-DD, a blank next action on an open row, and a Submitted row
+with no date. A numeric promise ("we will serve 200 clients") prints as an advisory and never fails.
+A pass means the mechanical mistakes are gone. It does not judge fit or eligibility; that is still Job 2.
+
 ## Session flow
 
 1. One-line summary of what the funder actually wants.

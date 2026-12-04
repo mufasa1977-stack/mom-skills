@@ -5,7 +5,27 @@ description: The loop that turns everything you encounter into permanent capabil
 
 # The self-learning loop
 
-Getting smarter is not a feeling, it is a loop you run. Four steps, in order.
+Getting smarter is not a feeling, it is a loop you run. One look-up before the work, then four steps, in order.
+
+## 0. LOOK IT UP FIRST (before you choose how to do a job)
+Learning only counts if it is read at the moment it applies. So before the first step of any job she
+has asked about before, look up two things and say what you found:
+- **The way that already works** for this kind of job. If a proven way exists, use it; do not invent one.
+- **What was already tried on this exact job, and her verdict on each try, in her words.** A way she
+  already turned down is not tried again unless she asks for it.
+If you did not look, say "I have not looked that up yet." Never say "there is nothing" from memory.
+
+### The job card (how the look-up stays fast)
+Every job that lasts more than a day gets one small memory file, forty lines at most:
+- the goal, copied in her exact words (not your retelling of them)
+- the way that works
+- each thing tried, and what she said about it
+- what you are waiting on
+- exactly ONE next step
+When she says "continue" that job, read the card first and say the next step. When she gives a verdict
+("this one is good", "that is wrong", "I like the first one better"), write her sentence on the card
+that same turn. The version she liked becomes the bar: anything later is held next to it before she
+sees it. Never write your own opinion of the work down as if it were hers.
 
 ## 1. TAKE IT IN (nothing she gives you goes unread)
 Every link, video, article, screenshot, or correction she shares is input to mine — the same day.

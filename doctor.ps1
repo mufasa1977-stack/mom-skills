@@ -4,7 +4,7 @@
   app state back, so "it opens again" is not proof the brain, skills, memory and hook survived.
 
   CHECKS (and fixes what is safe to fix automatically):
-    1. brain      ~/.claude/CLAUDE.md exists and contains the five-laws section
+    1. brain      ~/.claude/CLAUDE.md exists and contains the laws section
     2. skills     every folder has a top-level SKILL.md, and NO nested duplicate (skills/x/x/)
     3. memory     ~/.claude/memory/MEMORY.md exists and is not empty
     4. hook       hooks/mom_session_reflex.ps1 present AND wired into settings.json SessionStart
@@ -32,7 +32,7 @@ $brainTxt = if (Test-Path $brain) { Get-Content $brain -Raw } else { '' }
 # laptop - say plainly that you can't") made an otherwise-healthy assistant refuse real work for a
 # month. "The file exists" is not the check. "The file contains the laws" is the check.
 $required = @(
-  @{ marker = 'five laws that stop you sliding backwards'; why = 'anti-regression laws' },
+  @{ marker = 'laws that stop you sliding backwards';      why = 'anti-regression laws' },
   @{ marker = 'KNOW YOUR HANDS';                           why = 'never-say-I-cant law (added 2026-08-04)' }
 )
 $missing = @($required | Where-Object { $brainTxt -notmatch [regex]::Escape($_.marker) })
